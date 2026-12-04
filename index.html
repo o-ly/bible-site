@@ -238,6 +238,7 @@ footer{border-top:1px solid var(--line);padding:var(--s7) 0 var(--s8);display:fl
         <span><iconify-icon icon="ph:columns"></iconify-icon>Паралельні переклади</span>
         <span><iconify-icon icon="ph:tag"></iconify-icon>Теги за 28 віруваннями</span>
         <span><iconify-icon icon="ph:note-pencil"></iconify-icon>Нотатки до віршів</span>
+        <span><iconify-icon icon="ph:link"></iconify-icon>Паралельні місця</span>
         <span><iconify-icon icon="ph:wifi-slash"></iconify-icon>Працює офлайн</span>
       </div>
     </div>
@@ -253,9 +254,9 @@ footer{border-top:1px solid var(--line);padding:var(--s7) 0 var(--s8);display:fl
 
 <script>
 const RELEASE = {
-  version: "1.1.0",
-  mac: { url: "https://github.com/o-ly/bible-site/releases/latest/download/Bible-Mac.dmg", size: "57 МБ", sha256: "38688d6b7915b9bb8f5c4c7f8a0b1151952b36979e7cc7d5f751cfd18a924b0f" },
-  win: { url: "https://github.com/o-ly/bible-site/releases/latest/download/Bible-Windows-setup.exe", size: "40 МБ", sha256: "9ecc79527582c389cfa680fc913168cbb06db2870d6c0e32d005136cdcd29aac" }
+  version: "1.2.0",
+  mac: { url: "https://github.com/o-ly/bible-site/releases/latest/download/Bible-Mac.dmg", size: "62 МБ", sha256: "564d34d73f8600537a933c4fd425d8a6aee6f6d891507b1fb145002e9f0d31b7" },
+  win: { url: "https://github.com/o-ly/bible-site/releases/latest/download/Bible-Windows-setup.exe", size: "42 МБ", sha256: "d97b48d7b4c3890971f14b23b54db25e4fecbd32e3bc3cdb0a874a842fdfd251" }
 };
 
 document.querySelectorAll("[data-version]").forEach(el => el.textContent = RELEASE.version);
